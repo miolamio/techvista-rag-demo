@@ -1,0 +1,31 @@
+sku,product_name,category,warehouse_location,stock_quantity,reserved_quantity,available_quantity,reorder_level,supplier,last_restock_date,next_restock_date
+IP15PM-256,iPhone 15 Pro Max 256GB,Смартфоны,Москва ЦС,45,8,37,20,Apple Authorized,2024-03-15,2024-04-10
+SGS24U-512,Samsung Galaxy S24 Ultra 512GB,Смартфоны,Москва ЦС,62,5,57,25,Samsung Russia,2024-03-20,2024-04-15
+XM14P-512,Xiaomi 14 Pro 512GB,Смартфоны,Москва ЦС,78,12,66,30,Xiaomi Official,2024-03-18,2024-04-12
+MBP16-M3MAX,MacBook Pro 16 M3 Max,Ноутбуки,Москва ЦС,18,3,15,10,Apple Authorized,2024-03-10,2024-04-05
+ASUS-ROGG16,ASUS ROG Zephyrus G16,Ноутбуки,Москва ЦС,24,2,22,15,ASUS Russia,2024-03-22,2024-04-20
+LEN-X1C12,Lenovo ThinkPad X1 Carbon Gen 12,Ноутбуки,Москва ЦС,31,4,27,20,Lenovo Russia,2024-03-12,2024-04-08
+SONY-XM5,Sony WH-1000XM5,Аудиотехника,Москва ЦС,156,18,138,50,Sony Russia,2024-03-25,2024-04-22
+APP2-USBC,AirPods Pro 2 USB-C,Аудиотехника,Москва ЦС,203,32,171,80,Apple Authorized,2024-03-28,2024-04-25
+JBL-CH5,JBL Charge 5,Аудиотехника,Москва ЦС,89,7,82,40,JBL Official,2024-03-17,2024-04-15
+XM-BULB-RGB,Умная лампа Xiaomi Mi Smart Bulb RGB,Умный дом,Москва ЦС,450,45,405,200,Xiaomi Official,2024-03-20,2024-04-18
+YA-PLUG,Умная розетка Яндекс,Умный дом,Москва ЦС,312,28,284,150,Яндекс,2024-03-22,2024-04-20
+XM-VAC-S10P,Xiaomi Robot Vacuum S10+,Умный дом,Москва ЦС,34,6,28,15,Xiaomi Official,2024-03-15,2024-04-10
+APL-35W-2C,Зарядное Apple 35W Dual USB-C,Аксессуары,Москва ЦС,267,21,246,100,Apple Authorized,2024-03-18,2024-04-15
+APL-USBC-LTG,Кабель USB-C to Lightning 2m Apple,Аксессуары,Москва ЦС,412,38,374,200,Apple Authorized,2024-03-25,2024-04-22
+SD-EXT256,Карта памяти SanDisk Extreme PRO 256GB,Аксессуары,Москва ЦС,178,14,164,80,SanDisk Official,2024-03-10,2024-04-08
+IP15PM-256,iPhone 15 Pro Max 256GB,Смартфоны,СПб ЗС,28,3,25,15,Apple Authorized,2024-03-14,2024-04-09
+SGS24U-512,Samsung Galaxy S24 Ultra 512GB,Смартфоны,СПб ЗС,35,4,31,20,Samsung Russia,2024-03-19,2024-04-14
+XM14P-512,Xiaomi 14 Pro 512GB,Смартфоны,СПб ЗС,42,6,36,25,Xiaomi Official,2024-03-17,2024-04-11
+MBP16-M3MAX,MacBook Pro 16 M3 Max,Ноутбуки,СПб ЗС,12,1,11,8,Apple Authorized,2024-03-09,2024-04-04
+ASUS-ROGG16,ASUS ROG Zephyrus G16,Ноутбуки,СПб ЗС,16,2,14,10,ASUS Russia,2024-03-21,2024-04-19
+LEN-X1C12,Lenovo ThinkPad X1 Carbon Gen 12,Ноутбуки,СПб ЗС,19,2,17,12,Lenovo Russia,2024-03-11,2024-04-07
+SONY-XM5,Sony WH-1000XM5,Аудиотехника,СПб ЗС,92,10,82,40,Sony Russia,2024-03-24,2024-04-21
+APP2-USBC,AirPods Pro 2 USB-C,Аудиотехника,СПб ЗС,124,18,106,60,Apple Authorized,2024-03-27,2024-04-24
+JBL-CH5,JBL Charge 5,Аудиотехника,СПб ЗС,54,4,50,30,JBL Official,2024-03-16,2024-04-14
+XM-BULB-RGB,Умная лампа Xiaomi Mi Smart Bulb RGB,Умный дом,СПб ЗС,278,22,256,150,Xiaomi Official,2024-03-19,2024-04-17
+YA-PLUG,Умная розетка Яндекс,Умный дом,СПб ЗС,189,15,174,100,Яндекс,2024-03-21,2024-04-19
+XM-VAC-S10P,Xiaomi Robot Vacuum S10+,Умный дом,СПб ЗС,21,3,18,12,Xiaomi Official,2024-03-14,2024-04-09
+APL-35W-2C,Зарядное Apple 35W Dual USB-C,Аксессуары,СПб ЗС,156,12,144,80,Apple Authorized,2024-03-17,2024-04-14
+APL-USBC-LTG,Кабель USB-C to Lightning 2m Apple,Аксессуары,СПб ЗС,245,19,226,120,Apple Authorized,2024-03-24,2024-04-21
+SD-EXT256,Карта памяти SanDisk Extreme PRO 256GB,Аксессуары,СПб ЗС,104,8,96,60,SanDisk Official,2024-03-09,2024-04-07
